@@ -1,16 +1,16 @@
 /* Shared look for every TamaKana page. Loaded after each page's own styles. */
 :root{
-  --navy:#4A2142;
-  --ink-hover:#36172F;
-  --on-ink-soft:#E5CFDD;
-  --slate:#6E5268;
+  --navy:#3D2A20;
+  --ink-hover:#2A1C15;
+  --on-ink-soft:#E3D3C6;
+  --slate:#6B5649;
   --butter:#FFD45C;
   --butter-soft:#FFF1C2;
   --paw:#F3A5B6;
   --paw-deep:#C2546D;
   --paper:#FFFFFF;
-  --mist:#F7EFF3;
-  --rule:#E8D9E2;
+  --mist:#F6F0EA;
+  --rule:#E6DACF;
 
   /* old names, so reviews and photos pages pick up the new palette */
   --bg:var(--paper);
